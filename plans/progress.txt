@@ -1,0 +1,1 @@
+Progress log (append only). Each entry should include what changed and how it was verified.

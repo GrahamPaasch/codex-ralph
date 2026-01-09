@@ -1,0 +1,12 @@
+[
+  {
+    "id": "replace-me-01",
+    "title": "Replace this PRD with your project tasks",
+    "description": "Edit plans/prd.json to list small, testable features for Codex.",
+    "steps": [
+      "Describe the behavior in user terms",
+      "List the minimal checks that prove it works"
+    ],
+    "passes": false
+  }
+]
